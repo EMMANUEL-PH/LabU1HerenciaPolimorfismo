@@ -6,8 +6,6 @@ package labu1herenciapolimorfismo;
  */
 public class Media 
 {
-    // TODO 1: Crea los campos titulo y autor de tipo String
-    // y privados
     private String titulo;
     private String autor;
     
@@ -17,7 +15,6 @@ public class Media
         this.autor = autor;
     }
 
-    // TODO 2: Crea los getter y setter para los campos
     
     /**
      * @return the titulo
@@ -49,11 +46,7 @@ public class Media
     public void setAutor(String autor) 
     {
         this.autor = autor;
-    }
-
-    // TODO 4: Crea un método llamado play(), público de tipo void
-    // este método tiene la siguiente instrucción.
-    // System.out.println("Playing: " + title + " by " + creator);  
+    } 
     
     public void play()
     {
